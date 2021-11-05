@@ -30,3 +30,6 @@ POST /notebooks/notes/:notesid
 EDIT /notebooks/notes/:notesid/edit
 
 DELETE /notebooks/notes/:notesid
+
+## About
+GET /about
