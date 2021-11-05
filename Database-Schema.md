@@ -8,6 +8,17 @@
 | createdAt  | timestamp | not null  |
 | updatedAt  | timestamp | not null  |
 
+## Notebook
+| Notebook    | Data Type  | Details    |
+|-------------|------------|------------|
+| ID          | integer    | PK Not Null|
+| userId      | integer    | not null   |
+| title       | string     | not null   |
+| createdAt   | timestamp  | not null   |
+| updatedAt   | timestamp  | not null   |
+
+- userId references users table
+
 ## Notes
 | Notes       | Data Type  | Details    |
 |-------------|------------|------------|
@@ -21,14 +32,3 @@
 
 - userId references users table
 - notebookId reference Notebooks table
-
-## Notebook
-| Notebook    | Data Type  | Details    |
-|-------------|------------|------------|
-| ID          | integer    | PK Not Null|
-| userId      | integer    | not null   |
-| title       | string     | not null   |
-| createdAt   | timestamp  | not null   |
-| updatedAt   | timestamp  | not null   |
-
-- userId references users table
