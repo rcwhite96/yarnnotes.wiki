@@ -26,7 +26,10 @@
 | userId      | integer    | not null   |
 | notebookId  | integer    | not null   |
 | title       | string     | not null   |
-| content     | text       | not null   |
+| hook size   | integer    |            |
+| needle size | integer    |            |
+| yarn        | string(250)| not null   |
+| description | text       | not null   |
 | createdAt   | timestamp  | not null   |
 | updatedAt   | timestamp  | not null   |
 
