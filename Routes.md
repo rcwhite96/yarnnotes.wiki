@@ -1,5 +1,5 @@
 ## Home
-/
+GET /
 
 ## Login
 GET /login
@@ -12,21 +12,21 @@ GET /signup
 POST /signup
 
 ## Notebooks
-GET all notebooks: /notebooks
+GET all /notebooks
 
-GET one notebook: /notebook/id
+GET  /notebook/:id
 
-POST new notebook: /notebook/new
+POST /notebook/new
 
-EDIT notebook: /notebook/id
+EDIT /notebook/:id
 
-DELETE notebook: /notebook/id
+DELETE /notebook/:id
 
 ## Notes
-GET notes: /notebooks/notes/notesid
+GET /notebooks/notes/:notesid
 
-POST notes: /notebooks/notes/notesid
+POST /notebooks/notes/:notesid
 
-EDIT notes: /notebooks/notes/notesid/edit
+EDIT /notebooks/notes/:notesid/edit
 
-DELETE notes: /notebooks/notes/notesid/edit
+DELETE /notebooks/notes/:notesid
