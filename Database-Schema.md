@@ -31,7 +31,7 @@
 | userId      | integer    | not null   |
 | notebookId  | integer    | not null   |
 | title       | string     | not null   |
-| hook size   | integer    |            |
+| hook size   | string     |            |
 | needle size | integer    |            |
 | yarn        | string(250)| not null   |
 | description | text       | not null   |
