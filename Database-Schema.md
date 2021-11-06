@@ -32,7 +32,7 @@
 | notebookId  | integer    | not null   |
 | title       | string     | not null   |
 | hook size   | string     |            |
-| needle size | integer    |            |
+| needle size | string|            |
 | yarn        | string(250)| not null   |
 | description | text       | not null   |
 | createdAt   | timestamp  | not null   |
